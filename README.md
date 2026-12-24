@@ -1,5 +1,7 @@
 # Giants of Tofo
 
+**▶ Play here · Jogar aqui: <https://nlauchande.github.io/giants-of-tofo/>**
+
 An open window, a long lens, and the sea off Tofo in the late afternoon sun. You sit in the right-hand seat of a small two-seater. Tia Celeste flies. She takes off from Inhambane, follows the real coast past Tofinho, Tofo and the Barra lighthouse, turns out over the reefs, and brings you home across Inhambane Bay. All you have to do is work the camera. Find the whale shark first.
 
 There are 23 subjects for the notebook in a December flight: whale sharks, manta rays, turtles, dolphins, flamingos, monkeys, dhows, surfers and more. Humpback whales come from June to October, so they are only there when you choose August in the settings.
@@ -24,9 +26,9 @@ python3 tools/serve.py
 
 Then open http://localhost:8777/docs/ in Chrome, Edge, Firefox or Safari.
 
-## Put it on the web
+## On the web
 
-`docs/` is the whole site. On GitHub: Settings, Pages, Deploy from a branch, then the branch and the folder `/docs`. Nothing has to be built and there is no server.
+The game is online at <https://nlauchande.github.io/giants-of-tofo/>. That is the `docs/` folder of the `main` branch, so a change pushed there goes live by itself. Nothing has to be built and there is no server.
 `python3 tools/pack_play.py OUTDIR` writes the same game in about a hundred files, for places that do not take many.
 
 ## Controls
